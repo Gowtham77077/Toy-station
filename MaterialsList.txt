@@ -1,8 +1,18 @@
+<<<<<<< HEAD
 Plastic body of an aircraft toy
 Machine to use charge battery
 A chargable batterys
+=======
+Remote
+Plastic body of cars
+small tyres
+>>>>>>> feature/meterials
 .
 .
 .
 .
+<<<<<<< HEAD
 
+=======
+.
+>>>>>>> feature/meterials
